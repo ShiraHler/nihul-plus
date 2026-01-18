@@ -1,0 +1,136 @@
+/* איפוס בסיסי */
+* {
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+/* חשוב: גובה מלא ל־React */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  direction: rtl;
+}
+
+/* מסך מלא */
+.page {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #3b2a66, #0b1020);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* הכרטיס */
+.card {
+  width: 360px;
+  max-width: calc(100% - 32px); /* חשוב לנייד */
+  padding: 28px;
+  background: rgba(15, 20, 40, 0.92);
+  border-radius: 22px;
+  color: white;
+}
+
+/* לוגו */
+.logo {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 12px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+/* כותרות */
+h1 {
+  text-align: center;
+  margin: 12px 0 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #b5b5d6;
+  font-size: 14px;
+}
+
+/* בחירת תפקיד */
+.role-switch {
+  display: flex;
+  margin: 18px 0;
+  background: #121833;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.role-switch button {
+  flex: 1;
+  padding: 10px;
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.role-switch .active {
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  color: white;
+}
+
+/* שורה כפולה */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+/* שדות */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 14px;
+  border: none;
+  background: #f1f1f1;
+}
+
+/* הערות */
+small {
+  display: block;
+  margin-top: 4px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+small.ok {
+  color: #22c55e;
+}
+
+/* כפתור */
+.submit {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 18px;
+  border: none;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* קישור התחברות */
+.login {
+  display: block;
+  margin-top: 16px;
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+}
